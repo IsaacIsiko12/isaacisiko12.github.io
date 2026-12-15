@@ -1,0 +1,31 @@
+[
+  {
+    "listing": "/projects.html",
+    "items": [
+      "/projects/ai-model-evaluation.html",
+      "/projects/biostatistics-training.html",
+      "/projects/clinical-survey-analysis.html",
+      "/projects/churn-prediction.html",
+      "/projects/customer-feedback-nlp.html",
+      "/projects/recommendation-engine.html",
+      "/projects/etl-and-sql-analytics.html",
+      "/projects/fraud-detection.html",
+      "/projects/mentorship-program-data.html",
+      "/projects/nonprofit-data-operations.html",
+      "/projects/policy-analytics-pipelines.html",
+      "/projects/program-monitoring-evaluation.html",
+      "/projects/public-health-predictive-modelling.html",
+      "/projects/study-design-evidence-synthesis.html"
+    ]
+  },
+  {
+    "listing": "/publications.html",
+    "items": [
+      "/papers/adapting-to-hiv.html",
+      "/papers/cervical-cancer-screening.html",
+      "/papers/ncd-risk-factors-hiv.html",
+      "/papers/intimate-partner-violence.html",
+      "/papers/teenage-pregnancy.html"
+    ]
+  }
+]
