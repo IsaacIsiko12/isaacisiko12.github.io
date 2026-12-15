@@ -1,0 +1,18 @@
+---
+title: "Customer Feedback NLP"
+description: "NLP models that analyse customer feedback."
+categories: [Machine-learning, NLP]
+---
+
+# Context
+
+**Organisation:** AMDARI  
+**Period:** Aug 2024 - Present
+
+# What I did
+
+- Implemented NLP models to analyse customer feedback
+
+# Outcome
+
+Contributed to a 30% increase in customer satisfaction.

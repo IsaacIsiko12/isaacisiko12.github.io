@@ -1,0 +1,39 @@
+---
+title: "Education and Awards"
+toc: true
+---
+
+# Education
+
+| Degree | Institution | Location |
+|:-------|:------------|:---------|
+| MSc Candidate, Population and Public Health | The University of British Columbia | Vancouver, Canada |
+| MSc, Public Health | NIMS University | Jaipur, India |
+| BTech, Computer Engineering | Marwadi University | India |
+| Master of Arts, Clinical Psychology | Indira Gandhi National Open University (IGNOU) | Delhi, India |
+
+# Certifications
+
+| Certification | Focus |
+|:--------------|:------|
+| Data Science and Machine Learning with R | Data science |
+| SPSS Masterclass: From Beginner to Advanced | Statistics |
+| The STATA Omnibus: Regression and Modelling with STATA | Statistics |
+| Bioinformatics for Biologists: An Introduction to Linux, Bash Scripting, and R | Bioinformatics |
+| Making Sense of Genomic Data: COVID-19 Web-Based Bioinformatics | Genomics |
+| From Swab to Server: Testing, Sequencing, and Sharing During a Pandemic | Genomics |
+| A Practical Guide for SARS-CoV-2 Whole Genome Sequencing | Genomics |
+| Basic Course in Biomedical Research | Research methods |
+| Research Methods Program 2022 | Research methods |
+
+# Awards and honors
+
+::: {.callout-important}
+# Scholarships and leadership
+E-VAB Full Scholarship, Prestigious Impact Scholarship, Study in India Full Scholarship, and the Aspire Institute 2024 Cohort 2 Leadership Programme.
+:::
+
+# Languages
+
+English (Full Professional)
+

@@ -1,0 +1,65 @@
+---
+title: "Skills"
+toc: true
+---
+
+# Public health and research skills
+
+| Skill | How it shows up in my work |
+|:------|:---------------------------|
+| Epidemiology | Community-based, survey-based and clinical studies on HIV, reproductive health, cancer screening and non-communicable diseases |
+| Biostatistics | Statistical modelling, regression, and predictive modelling in R, Python, STATA and SPSS |
+| Study design and evidence synthesis | Supporting study design and evidence synthesis for research stakeholders |
+| Survey and clinical data analysis | Survey datasets of 2,500+ records; clinical datasets of 1,000 to 5,000+ records |
+| Qualitative and quantitative methods | Mixed analyses for policy insights; a qualitative study on young people living with HIV |
+| Monitoring and evaluation | Results tracking, evaluation frameworks and program reporting |
+| Data collection and quality control | Collection, cleaning and quality control for clinical and community-based studies |
+| Scientific communication | Technical reports, presentations, hospital reports, a research thesis and manuscripts |
+| Teaching and mentoring | Teaching assistant in global health; mentor to 30+ analysts |
+
+# Technical skills by area
+
+```{r}
+#| echo: false
+skills <- data.frame(
+  Area = c("Programming and Analysis",
+           "Machine Learning and AI",
+           "Data Libraries",
+           "Databases",
+           "BI and Visualisation",
+           "Tools and Platforms"),
+  Tools = c("Python, R, SQL, STATA, SPSS",
+            "Scikit-Learn, TensorFlow, PyTorch, Keras, NLP, OpenCV, MediaPipe",
+            "Pandas, NumPy, Matplotlib, Seaborn, ggplot2",
+            "Microsoft SQL Server, MySQL, PostgreSQL",
+            "Tableau, Microsoft Power BI, DAX, Excel",
+            "Git/version control, Linux, Bash, cloud computing, Microsoft Office, Google Workspace")
+)
+knitr::kable(skills, caption = "Technical skills")
+```
+
+# Tools by task
+
+| Task | Tools I use |
+|:-----|:------------|
+| Statistical modelling and biostatistics | R, Python, STATA, SPSS |
+| Machine learning | Scikit-Learn, TensorFlow, PyTorch, Keras |
+| Natural language processing and computer vision | NLP, OpenCV, MediaPipe |
+| Data pipelines and ETL | SQL, Python, R, SQL Server, MySQL, PostgreSQL |
+| Dashboards and reporting | Power BI, Tableau, DAX, Excel, ggplot2 |
+| Reproducibility and collaboration | Git, Linux, Bash, Google Workspace |
+
+::: {.callout-note}
+# Looking for examples?
+See how I have used these skills on the [Projects](projects.qmd) and [Public Health Focus Areas](publichealth.qmd) pages.
+:::
+
+# Domain expertise
+
+- Public health and epidemiology
+- Biostatistics
+- Health data science
+- Monitoring, evaluation and policy analytics
+- Global health
+- AI model evaluation and data quality
+

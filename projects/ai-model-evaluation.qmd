@@ -1,0 +1,20 @@
+---
+title: "AI Model Evaluation"
+description: "Citation-backed comparison of AI model outputs."
+categories: [Evaluation, AI]
+---
+
+# Context
+
+**Organisation:** Mercor  
+**Period:** Jan 2026 - Present
+
+# What I did
+
+- Delivered comparative evaluations of AI model outputs to support quality ranking across model versions
+- Identified technical failures through direct file-level inspection
+- Re-verified findings and corrected assessments before finalising scores
+
+# Outcome
+
+Quality rankings grounded in data science, statistics and health research expertise.

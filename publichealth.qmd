@@ -1,0 +1,63 @@
+---
+title: "Public Health Focus Areas"
+toc: true
+---
+
+My public health work covers epidemiology, health research, health programs and global health. This page links each area to my publications, roles and training.
+
+# Areas at a glance
+
+| Area | What I have done | Where |
+|:-----|:-----------------|:------|
+| Epidemiology and population health | Community-based and survey-based studies; statistical modelling of health data | NIMS Department of Community Medicine; UBC SPPH |
+| HIV | Studies on non-communicable disease risk factors, cervical cancer screening knowledge, and lived experience of young people | Three publications |
+| Reproductive and adolescent health | A community-based study of teenage pregnancy in Uganda | Publications |
+| Violence against women | Prevalence and factors of intimate partner sexual violence in Kenya | Publications |
+| Non-communicable diseases | Predictors of risk factors in a tertiary hospital in Nigeria | Publications |
+| Cancer screening | Knowledge of cervical cancer screening practices in Jos, Nigeria | Publications |
+| Health programs and evaluation | Monitoring and evaluation, program reporting, partnership tracking and planning | SafeMom Uganda; BCCESS; MEPER |
+| Global health education | Teaching assistant for Working in Global Health | UBC |
+| Genomics and bioinformatics | Training in SARS-CoV-2 sequencing and genomic data | Certifications |
+
+# Epidemiology and population health
+
+I analyse clinical and community data to find patterns that matter for health. At NIMS University and NIMS Hospital, in the Department of Community Medicine, I managed data collection, cleaning and quality control for clinical and community-based studies, analysed datasets of 1,000 to 5,000+ records, and analysed survey data with 2,500+ records. At UBC I build statistical pipelines for large-scale public health datasets.
+
+# HIV and infectious disease
+
+Three of my selected publications focus on HIV: a study of non-communicable disease risk factors among people living with HIV and HIV-negative patients, a comparison of cervical cancer screening knowledge among HIV-infected and uninfected women, and a qualitative study of autonomy and vulnerability among young people living with HIV in Tororo District, Uganda. I have also completed training in SARS-CoV-2 sequencing and related bioinformatics.
+
+# Reproductive, maternal and adolescent health
+
+My research includes a community-based cross-sectional study of teenage pregnancy and its associated factors among girls aged 13 to 19 in Apac District, Uganda, and a study of cervical cancer screening knowledge among women in Jos, Nigeria.
+
+# Violence against women
+
+I have analysed the prevalence of and factors influencing intimate partner sexual violence among women aged 15 to 49 in Kenya, using the 2022 Kenya Demographic and Health Survey.
+
+# Non-communicable diseases and cancer screening
+
+Beyond HIV, I have studied predictors of non-communicable disease risk factors in a Nigerian tertiary hospital, and knowledge of cervical cancer screening practices.
+
+# Health programs, monitoring and evaluation
+
+I work on how health and community programs collect data, report results and plan. This includes monitoring and evaluation frameworks and results tracking at MEPER, program monitoring and evaluation data at SafeMom Uganda, program planning and partnership tracking at BCCESS, and structured data operations at Beacon Child Africa.
+
+::: {.callout-note}
+## Health systems
+My health systems experience is on the information and program side: data collection, quality control, monitoring and evaluation, reporting and evidence-based planning in hospital, university and nonprofit settings.
+:::
+
+# Global health education
+
+I was a teaching assistant for SPPH 300: Working in Global Health at the University of British Columbia (January to April 2026), and I mentor analysts through PHIGA.
+
+# Research methods and training
+
+My training includes the Basic Course in Biomedical Research, the Research Methods Program 2022, bioinformatics with Linux, Bash and R, and genomic data courses, alongside certifications in STATA, SPSS and data science with R. See the [Education and Awards](education.qmd) page.
+
+::: {.callout-tip}
+# Read the research
+Browse my papers on the [Publications](publications.qmd) page.
+:::
+

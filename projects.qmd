@@ -1,0 +1,14 @@
+---
+title: "Projects"
+listing:
+  contents: projects
+  type: table
+  sort: "title"
+  categories: true
+  sort-ui: [title, categories]
+  filter-ui: true
+  fields: [title, description, categories]
+---
+
+Selected projects and work highlights. Use the search box or the category tags to filter the list.
+

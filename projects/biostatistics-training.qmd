@@ -1,0 +1,20 @@
+---
+title: "Biostatistics Leadership and Training"
+description: "Leading a biostatistics group and mentoring analysts."
+categories: [Training, Public-health]
+---
+
+# Context
+
+**Organisation:** Public Health Interest Group Africa (PHIGA)  
+**Period:** Jan 2024 - Present
+
+# What I did
+
+- Led the Biostatistics group and set analytical methodology and data quality standards
+- Trained and mentored 30+ analysts in R and Python
+- Developed annual analytical work plans and coordinated subgroup research
+
+# Outcome
+
+Analytical frameworks adopted organisation-wide for research design and reporting.

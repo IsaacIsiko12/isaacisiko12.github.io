@@ -1,11 +1,62 @@
 ---
-title: "isaacisiko12.github.io"
+title: "Isaac Isiko"
+subtitle: "Public Health Researcher | Epidemiology and Biostatistics | Health Data Scientist | MSc Candidate, University of British Columbia"
+image: images/profile.jpg
+about:
+  template: trestles
+  image-width: 14em
+  image-shape: round
+  links:
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/isikoisaac/
+    - icon: mortarboard
+      text: Google Scholar
+      href: https://scholar.google.com/citations?hl=en&user=UCn8lcYAAAAJ
+    - icon: github
+      text: GitHub
+      href: https://github.com/isaacisiko12
+    - icon: envelope
+      text: Email
+      href: mailto:isaacisiko12@gmail.com
 ---
 
-This is a Quarto website.
+# About me
 
-To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+I am a public health researcher and Health Data Scientist with a clinical and public health foundation spanning Medicine, Public Health, Epidemiology, Biostatistics, and Computer Engineering, and 3+ years of applied experience in research, statistical modelling, machine learning, ETL pipelines, and dashboard development. I am a published researcher and an MSc candidate in Population and Public Health at the University of British Columbia in Vancouver, Canada.
 
-```{r}
-1 + 1
-```
+::: callout-note
+# Welcome
+
+Use the **About**, **Work**, **Research** and **Contact** links in the menu above to explore my background, experience, skills, projects, public health focus areas and publications.
+:::
+
+# What I do
+
+- **Public health research and epidemiology:** community-based, survey-based and qualitative studies on HIV, reproductive and adolescent health, cancer screening, non-communicable diseases and violence against women.
+- **Health programs and evaluation:** monitoring and evaluation, program reporting, partnership tracking and evidence-based planning.
+- **Biostatistics and health data science:** statistical modelling, survey analysis, predictive models and reproducible workflows in R and Python.
+- **Global health teaching and mentoring:** teaching assistant for Working in Global Health, and mentor to 30+ analysts.
+- **Machine learning and AI:** churn prediction, fraud detection, recommendation engines, NLP and AI model evaluation.
+
+# Selected results
+
+| Area | Result | Where |
+|:---|:---|:---|
+| Published research | Selected publications on HIV, reproductive and adolescent health, cancer screening, non-communicable diseases and violence against women | Publications page |
+| Survey analysis | 2,500+ records analysed; recommendations adopted by leadership | NIMS Hospital |
+| Training and mentoring | 30+ analysts trained in R and Python | PHIGA |
+| Churn prediction | Improved by 35% | AMDARI |
+| Fraud detection | 28% fewer fraudulent transactions | AMDARI |
+| Cross-sell and up-sell | Increased by 20% | AMDARI |
+| Customer satisfaction | 30% increase using NLP | AMDARI |
+
+# Current roles
+
+- Data Research Analyst / Research Assistant, UBC School of Population and Public Health
+- Senior Data Analyst, Biostatistics Lead, Public Health Interest Group Africa (PHIGA)
+- Monitoring, Evaluation and Reporting Analyst, SafeMom Uganda
+- Founder and Data Operations Lead, Beacon Child Africa and SafeMom Uganda
+- Program Data Coordinator, BCCESS
+- Data Scientist, AMDARI
+- AI Model Evaluation and Data Quality Independent Contractor, Mercor

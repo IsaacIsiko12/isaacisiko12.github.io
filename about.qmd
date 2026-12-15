@@ -1,9 +1,45 @@
 ---
-title: "About"
+title: "Background"
+toc: true
 ---
 
-About this site
+# My path
 
-```{r}
-1 + 1
-```
+My work sits at the intersection of public health, clinical research and data science. I hold an MSc in Public Health from NIMS University in Jaipur, India, a BTech in Computer Engineering from Marwadi University, and a Master of Arts in Clinical Psychology from Indira Gandhi National Open University. I am now an MSc candidate in Population and Public Health at the University of British Columbia in Vancouver, building on a foundation that spans Medicine, Public Health, Epidemiology, Biostatistics, and Computer Engineering.
+
+# Public health and research
+
+I have worked in a hospital Department of Community Medicine, a university School of Population and Public Health, a public health interest group and nonprofit organisations. My research covers HIV, reproductive and adolescent health, cancer screening, non-communicable diseases and violence against women, using cross-sectional, survey-based and qualitative designs. See the [Public Health Focus Areas](publichealth.qmd) page and my [Publications](publications.qmd).
+
+# Health programs and evaluation
+
+I also work on the program side of health: monitoring and evaluation, results tracking, program reporting, partnership tracking and evidence-based planning. These roles help organisations understand what their programs deliver and plan what to do next.
+
+# How I work
+
+- I start from the question and the study design, then choose the methods.
+- I build **reproducible workflows** in R and Python, from data collection and cleaning to stakeholder reporting.
+- I use both **quantitative and qualitative** approaches.
+- I turn results into **reports, presentations, dashboards and manuscripts**.
+- I **teach and mentor** other analysts and students.
+
+# Where I have worked
+
+My work spans Canada, Uganda and India, with remote teams elsewhere, across hospitals, universities, policy research, nonprofit organisations and industry. Details are on the [Experience](experience.qmd) and [Projects](projects.qmd) pages.
+
+::: {.callout-tip}
+# In short
+I combine clinical and public health training with analytical skills, so I can move from study design and community data to models, reports and recommendations.
+:::
+
+# Awards and recognition
+
+- E-VAB Full Scholarship
+- Prestigious Impact Scholarship
+- Study in India Full Scholarship
+- Aspire Institute 2024 Cohort 2 Leadership Programme
+
+# Languages
+
+English (Full Professional)
+

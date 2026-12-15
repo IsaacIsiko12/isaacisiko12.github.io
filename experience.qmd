@@ -1,0 +1,176 @@
+---
+title: "Experience"
+toc: true
+---
+
+# Summary table
+
+```{r}
+#| echo: false
+exp <- data.frame(
+  Role = c("Data Research Analyst / Research Assistant",
+           "Senior Data Analyst, Biostatistics Lead",
+           "Data Research Analyst / Clinical Data Analyst",
+           "Monitoring, Evaluation and Reporting Analyst",
+           "Founder and Data Operations Lead",
+           "Program Data Coordinator",
+           "Data Scientist",
+           "Data Scientist",
+           "AI Model Evaluation and Data Quality Contractor",
+           "Data Science Intern"),
+  Organisation = c("UBC School of Population and Public Health",
+                   "Public Health Interest Group Africa (PHIGA)",
+                   "NIMS University and NIMS Hospital",
+                   "SafeMom Uganda",
+                   "Beacon Child Africa / SafeMom Uganda",
+                   "BCCESS",
+                   "MEPER Limited",
+                   "AMDARI",
+                   "Mercor",
+                   "MentorHub Technologies"),
+  Domain = c("Public health research",
+             "Biostatistics and public health research",
+             "Epidemiology and clinical research",
+             "Monitoring and evaluation",
+             "Nonprofit and program data",
+             "Program data and partnerships",
+             "Policy evaluation and analytics",
+             "Data science",
+             "AI evaluation",
+             "Data science"),
+  Period = c("Sep 2025 - Present",
+             "Jan 2024 - Present",
+             "Jun 2023 - Apr 2025",
+             "2024 - Present",
+             "Sep 2024 - Present",
+             "Oct 2025 - Present",
+             "Apr 2023 - 2025",
+             "Aug 2024 - Present",
+             "Jan 2026 - Present",
+             "Jan 2023 - Apr 2023")
+)
+knitr::kable(exp, caption = "Summary of professional experience")
+```
+
+# Timeline
+
+```{r}
+#| echo: false
+#| fig-height: 5
+#| fig-cap: "Timeline of roles. Start and end dates are approximate where the CV gives only a year."
+roles <- data.frame(
+  role  = c("Data Scientist (AMDARI)",
+            "Research Assistant (UBC SPPH)",
+            "AI Model Evaluation (Mercor)",
+            "Biostatistics Lead (PHIGA)",
+            "Data Scientist (MEPER)",
+            "Clinical Data Analyst (NIMS)",
+            "M&E Analyst (SafeMom Uganda)",
+            "Founder (Beacon Child Africa)",
+            "Program Data Coordinator (BCCESS)",
+            "Data Science Intern (MentorHub)"),
+  start = c(2024.58, 2025.67, 2026.00, 2024.00, 2023.25,
+            2023.42, 2024.00, 2024.67, 2025.75, 2023.00),
+  end   = c(2026.95, 2026.95, 2026.95, 2026.95, 2025.00,
+            2025.25, 2026.95, 2026.95, 2026.95, 2023.25)
+)
+roles <- roles[order(roles$start, decreasing = TRUE), ]
+n <- nrow(roles)
+par(mar = c(4, 17, 1, 1))
+plot(NA, xlim = c(2023, 2027), ylim = c(0.5, n + 0.5), yaxt = "n",
+     xlab = "Year", ylab = "", bty = "n")
+abline(v = 2023:2027, col = "grey85", lty = 3)
+segments(roles$start, seq_len(n), roles$end, seq_len(n),
+         lwd = 9, col = "#2C3E50", lend = 1)
+axis(2, at = seq_len(n), labels = roles$role, las = 1,
+     tick = FALSE, cex.axis = 0.8)
+```
+
+::: {.callout-tip}
+# Highlights
+- Contributed to a peer-reviewed publication, hospital reports and a research thesis from clinical and community-based studies
+- Analysed 2,500+ survey records, producing recommendations adopted by leadership
+- Trained and mentored 30+ analysts in statistical modelling with R and Python
+- Built machine learning models that improved churn prediction by 35% and reduced fraudulent transactions by 28%
+:::
+
+# Public health, epidemiology and research
+
+# Data Research Analyst / Research Assistant, UBC School of Population and Public Health (Sep 2025 - Present)
+
+- Build predictive models and statistical pipelines in R and Python to analyse large-scale public health datasets
+- Perform data cleaning, exploratory data analysis, and dashboard and report development for research stakeholders
+- Manage structured datasets end-to-end, from ingestion through analysis to stakeholder reporting
+- Support study design, evidence synthesis, and production of technical reports, presentations, and manuscripts
+- Maintain reproducible analytical workflows used in public health reporting and academic dissemination
+
+# Senior Data Analyst, Biostatistics Lead, PHIGA (Jan 2024 - Present)
+
+- Led the Biostatistics group, directing analytical methodology and data quality standards across research projects
+- Trained and mentored 30+ analysts in statistical modelling and data analysis techniques using R and Python
+- Built analytical frameworks later adopted organisation-wide for research design and reporting
+- Developed annual analytical work plans, coordinated subgroup research activities, and supported publication-focused outputs
+- Presented findings to partner organisations
+
+# Data Research Analyst / Clinical Data Analyst, NIMS University and NIMS Hospital, Department of Community Medicine (Jun 2023 - Apr 2025)
+
+- Applied machine learning and statistical modelling in R and Python to datasets of 1,000 to 5,000+ records
+- Built predictive models that identified statistically significant patterns, contributing to a peer-reviewed publication
+- Conducted large-scale survey data analysis (2,500+ records), producing recommendations adopted by leadership
+- Managed data collection, cleaning, and quality control for clinical and community-based studies using STATA and SPSS
+- Outputs: peer-reviewed publication, hospital reports, and a research thesis
+
+# Health programs, policy and evaluation
+
+## Founder and Data Operations Lead, Beacon Child Africa and SafeMom Uganda (Sep 2024 - Present)
+
+- Founded and lead a nonprofit, building structured data operations from an unorganised environment
+- Organise stakeholder and beneficiary data and standardise how service activity is tracked and communicated across partners
+- Build digital reporting structures and maintain web-facing content that communicates program activity and impact
+
+# Monitoring, Evaluation and Reporting Analyst, SafeMom Uganda (2024 - Present)
+
+- Own program monitoring and evaluation data, building tracking spreadsheets and reporting templates that work as lightweight dashboards for outreach and program performance
+- Manage partner reporting workflows and coordinate the data-informed planning cycle
+- Established recurring data collection templates and summary tracking sheets supporting stakeholder communication
+
+# Program Data Coordinator, BCCESS (Oct 2025 - Present)
+
+- Support mentorship program execution through data-informed planning workflows, partnership tracking, and program reporting
+- Helped build partnership tracking pipelines and process documentation that give leadership operational visibility for expansion planning
+
+# Data Scientist, MEPER Limited (Apr 2023 - 2025)
+
+- Designed and deployed machine learning and statistical models to support institutional research and policy analytics
+- Conducted quantitative and qualitative analyses using econometric and statistical methods to generate policy insights
+- Supported monitoring and evaluation frameworks, results tracking, and evidence-based planning
+- Built automated data pipelines and ETL workflows for recurring reporting cycles
+- Developed interactive dashboards and analytical reports for management and external stakeholders
+- Participated in client meetings and stakeholder workshops alongside senior management and external partners
+
+# Data science and AI
+
+# Data Scientist, AMDARI (Aug 2024 - Present)
+
+- Built and deployed machine learning models that improved churn prediction by 35%
+- Created a fraud detection algorithm in Python (Scikit-learn, TensorFlow) that reduced fraudulent transactions by 28%
+- Performed ETL on client data sources and used SQL to identify trends and operational improvement opportunities
+- Designed a customer recommendation engine that increased cross-sell and up-sell rates by 20%
+- Implemented NLP models to analyse customer feedback, contributing to a 30% increase in customer satisfaction
+
+# AI Model Evaluation and Data Quality Contractor, Mercor (Jan 2026 - Present)
+
+- Deliver citation-backed, comparative evaluations of AI model outputs to support quality ranking across model versions
+- Identify critical technical failures through direct file-level inspection
+- Apply domain expertise in data science, statistics, and health research to judge technical correctness and reasoning quality
+
+# Data Science Intern, MentorHub Technologies (Jan 2023 - Apr 2023)
+
+- Built and evaluated machine learning models generating predictive insights across multiple projects
+- Developed interactive dashboards in Python, R, and ggplot2
+- Delivered full data pipelines covering cleaning, EDA, and model validation
+
+# Teaching and service
+
+My teaching assistant role in SPPH 300: Working in Global Health, and my other UBC roles, are on the [Teaching and Leadership](service.qmd) page.
+

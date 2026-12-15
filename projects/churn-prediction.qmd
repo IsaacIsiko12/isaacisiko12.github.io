@@ -1,0 +1,19 @@
+---
+title: "Customer Churn Prediction"
+description: "Machine learning models for proactive customer retention."
+categories: [Machine-learning, Industry]
+---
+
+# Context
+
+**Organisation:** AMDARI  
+**Period:** Aug 2024 - Present
+
+# What I did
+
+- Built and deployed machine learning models to predict customer churn
+- Worked with a cross-functional team of senior data scientists and analysts
+
+# Outcome
+
+Improved churn prediction by 35%, enabling proactive customer retention strategies.

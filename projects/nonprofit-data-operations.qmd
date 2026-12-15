@@ -1,0 +1,21 @@
+---
+title: "Nonprofit Data Operations and Reporting"
+description: "Structured data, M&E templates and reporting for nonprofits."
+categories: [Nonprofit, Data-engineering]
+---
+
+# Context
+
+**Organisation:** Beacon Child Africa and SafeMom Uganda  
+**Period:** 2024 - Present
+
+# What I did
+
+- Built structured data operations from an unorganised environment
+- Standardised how service activity is tracked and communicated across partners
+- Built tracking spreadsheets and reporting templates that work as lightweight dashboards
+- Maintained web-facing content that communicates program activity and impact
+
+# Outcome
+
+More consistent partner reporting and clearer communication of program impact.

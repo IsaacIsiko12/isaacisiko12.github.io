@@ -1,0 +1,19 @@
+---
+title: "Fraud Detection Algorithm"
+description: "A Python fraud detection model using Scikit-learn and TensorFlow."
+categories: [Machine-learning, Industry]
+---
+
+# Context
+
+**Organisation:** AMDARI  
+**Period:** Aug 2024 - Present
+
+# What I did
+
+- Created a fraud detection algorithm in Python
+- Used Scikit-learn and TensorFlow
+
+# Outcome
+
+Reduced fraudulent transactions by 28%.

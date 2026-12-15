@@ -1,0 +1,19 @@
+---
+title: "ETL and SQL Analytics"
+description: "ETL on client data sources with SQL trend analysis."
+categories: [Data-engineering, Industry]
+---
+
+# Context
+
+**Organisation:** AMDARI  
+**Period:** Aug 2024 - Present
+
+# What I did
+
+- Performed ETL on client data sources
+- Used SQL to identify trends and operational improvement opportunities
+
+# Outcome
+
+Surfaced operational improvement opportunities for clients.

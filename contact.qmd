@@ -1,0 +1,25 @@
+---
+title: "Contact"
+---
+
+# Get in touch
+
+I am based in Vancouver, British Columbia, Canada, and I am happy to hear about research collaborations, data science projects and opportunities.
+
+| Where | Link |
+|:------|:-----|
+| Email | [isaacisiko12@gmail.com](mailto:isaacisiko12@gmail.com) |
+| LinkedIn | [linkedin.com/in/isikoisaac](https://www.linkedin.com/in/isikoisaac/) |
+| Google Scholar | [My publications](https://scholar.google.com/citations?hl=en&user=UCn8lcYAAAAJ) |
+| GitHub | [github.com/isaacisiko12](https://github.com/isaacisiko12) |
+
+::: {.callout-note}
+# Response time
+The fastest way to reach me is by email.
+:::
+
+# Organisations I lead
+
+- Beacon Child Africa: <https://beaconchildrenafrica.org/>
+- SafeMom Uganda: <https://safemomug.org/>
+

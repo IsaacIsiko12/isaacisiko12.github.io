@@ -1,0 +1,22 @@
+---
+title: "Policy Analytics Pipelines and Dashboards"
+description: "Automated pipelines, models and dashboards for policy research."
+categories: [Data-engineering, Policy]
+---
+
+# Context
+
+**Organisation:** Mutual Economic and Policy Evaluation Research (MEPER) Limited  
+**Period:** Apr 2023 - 2025
+
+# What I did
+
+- Designed and deployed machine learning and statistical models for institutional research
+- Built automated data pipelines and ETL workflows for recurring reporting cycles
+- Conducted quantitative and qualitative analyses using econometric and statistical methods
+- Developed interactive dashboards and analytical reports for management and external stakeholders
+- Supported monitoring and evaluation frameworks and results tracking
+
+# Outcome
+
+Improved consistency of data preparation, modelling and reporting across projects.

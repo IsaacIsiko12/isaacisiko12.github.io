@@ -1,0 +1,29 @@
+---
+title: "Teaching and Leadership"
+toc: true
+---
+
+# University of British Columbia
+
+| Role | Unit | Period |
+|:-----|:-----|:-------|
+| Teaching Assistant, SPPH 300: Working in Global Health | UBC | Jan 2026 - Apr 2026 |
+| Exam Assistant / Undergraduate Academic Assistant | UBC Centre for Accessibility | Dec 2025 - Apr 2026 |
+| Internal Communications Manager | UBC Black Students Network | Apr 2026 - Present |
+| Exam Invigilator | Sauder School of Business | Sep 2026 - Present |
+
+# Mentoring and training
+
+As Biostatistics Lead at Public Health Interest Group Africa (PHIGA), I trained and mentored 30+ analysts in statistical modelling and data analysis using R and Python, and built analytical frameworks later adopted organisation-wide.
+
+# Community and nonprofit work
+
+- Founder and Data Operations Lead of **Beacon Child Africa** and **SafeMom Uganda**, building structured data operations and reporting for partners.
+- Program Data Coordinator at **BCCESS** in British Columbia, supporting mentorship program planning, partnership tracking and reporting.
+
+::: {.callout-note}
+# Learn more
+Beacon Child Africa: <https://beaconchildrenafrica.org/>  
+SafeMom Uganda: <https://safemomug.org/>
+:::
+

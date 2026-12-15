@@ -1,0 +1,20 @@
+---
+title: "Clinical and Survey Data Analysis"
+description: "Statistical modelling of clinical and community survey data."
+categories: [Public-health, Epidemiology, Research]
+---
+
+# Context
+
+**Organisation:** NIMS University and NIMS Hospital, Department of Community Medicine  
+**Period:** Jun 2023 - Apr 2025
+
+# What I did
+
+- Applied machine learning and statistical modelling in R and Python to datasets of 1,000 to 5,000+ records
+- Analysed large-scale survey data (2,500+ records)
+- Managed data collection, cleaning and quality control using STATA and SPSS
+
+# Outcome
+
+Contributed to a peer-reviewed publication, hospital reports and a research thesis; recommendations were adopted by leadership.

@@ -3,20 +3,49 @@ project:
   output-dir: docs
 
 website:
-  title: "isaacisiko12.github.io"
+  title: "Isaac Isiko"
+  favicon: images/favicon.png
+  back-to-top-navigation: true
+  page-footer:
+    left: "Isaac Isiko | Public Health Researcher and Health Data Scientist"
+    right: "Built with Quarto"
   navbar:
     left:
       - href: index.qmd
         text: Home
-      - about.qmd
+      - text: "About"
+        menu:
+          - href: about.qmd
+            text: "Background"
+          - href: education.qmd
+            text: "Education and Awards"
+          - href: service.qmd
+            text: "Teaching and Leadership"
+      - text: "Work"
+        menu:
+          - href: experience.qmd
+            text: "Experience"
+          - href: skills.qmd
+            text: "Skills"
+          - href: projects.qmd
+            text: "Projects"
+      - text: "Research"
+        menu:
+          - href: publichealth.qmd
+            text: "Public Health Focus Areas"
+          - href: publications.qmd
+            text: "Publications"
+      - href: contact.qmd
+        text: Contact
+    right:
+      - icon: linkedin
+        href: https://www.linkedin.com/in/isikoisaac/
+      - icon: github
+        href: https://github.com/isaacisiko12
 
 format:
   html:
-    theme:
-      - cosmo
-      - brand
+    theme: flatly
     css: styles.css
-    toc: true
-
-editor: visual
+    toc: false
 

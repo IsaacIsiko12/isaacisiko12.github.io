@@ -1,0 +1,21 @@
+---
+title: "Public Health Predictive Modelling"
+description: "Reproducible predictive models and pipelines in R and Python."
+categories: [Public-health, Research]
+---
+
+# Context
+
+**Organisation:** UBC School of Population and Public Health  
+**Period:** Sep 2025 - Present
+
+# What I did
+
+- Build predictive models and statistical pipelines in R and Python
+- Clean data, run exploratory analysis and develop dashboards and reports
+- Manage structured datasets from ingestion to stakeholder reporting
+- Maintain reproducible analytical workflows
+
+# Outcome
+
+Workflows used in public health reporting and academic dissemination.
